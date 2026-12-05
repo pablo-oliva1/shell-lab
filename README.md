@@ -12,9 +12,13 @@ El objetivo es adquirir y perfeccionar habilidades en entornos shell, crear herr
 
 - [Reparación de disco](reparar-disco.md). Reparación de disco HDD que presenta problemas a la hora de montarlo en el sistema.
 
-- [Particionado simple](particionado-simple.md). Particionado de un disco de 2TB con una partición formateada en ext4 y otra encriptada con LUKS.
+- [Particionado simple](particionado-simple.md). Ejercicio de particionado de un disco de 2TB con una partición formateada en ext4 y otra encriptada con LUKS.
 
 - [Usuarios y permisos](usuarios.md). Ejercicio de administración básica de usuarios, grupos, permisos y paquetes. Se proponen 6 usuarios (1 responsable, 2 contables, 2 desarrolladores, 1 auditor), se configuran grupos, permisos y accesos.
+
+- [Encriptación híbrida y GPG](gpg.md). Ejercicio de envío de un documento confidencial entre dos usuarios por un canal inseguro, verificación de claves, cifrado híbrido, firma digital y pruebas de alteración ante un tercero que intercepta comunicación.
+
+- [Bastionado de acceso SSH](acceso-ssh.md). Ejercicio de bastionado de un servidor, bloque de root, acceso restringido a un grupo, autenticación solo por clave pública, puerto no estándar y límite de intentos de autenticación.
 
 ### En fish shell
 
