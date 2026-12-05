@@ -19,7 +19,7 @@ Selección? " OPCION
 
     case "$OPCION" in
         0) ;;
-	1) sudo apt update && apt list --upgradable;;
+	    1) sudo apt update && apt list --upgradable;;
         2) sudo apt update && apt list --upgradable > ~/Documentos/Paquetes_lista.txt && echo "Lista guardada en Documentos";;
         3) sudo apt update && sudo apt upgrade;;
         4) flatpak remote-ls --updates;;
